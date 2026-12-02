@@ -1,0 +1,29 @@
+{
+  "config_entries": {
+    "server": {
+      "label": "Server"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Sign in to radi.boo",
+      "description": "Sign in with your radi.boo account. A free account is enough."
+    },
+    "auth": {
+      "title": "Sign in to radi.boo",
+      "description": "Sign in on radi.boo and tap Connect."
+    }
+  },
+  "media": {
+    "recommendations": {
+      "mood_channels": { "name": "Mood Channels" },
+      "style_stations": { "name": "Style Stations" },
+      "new_releases": { "name": "New releases" },
+      "artists": { "name": "Artists" }
+    }
+  },
+  "manifest": {
+    "name": "radi.boo",
+    "description": "Play radi.boo, the radio for AI-generated music: Style Stations, Mood Channels, your likes and playlists."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "music",
+  "domain": "radiboo",
+  "stage": "beta",
+  "name": "radi.boo",
+  "description": "Play radi.boo, the radio for AI-generated music: Style Stations, Mood Channels, your likes and playlists.",
+  "codeowners": ["@bonq"],
+  "provides": ["artist", "album", "track", "playlist"],
+  "requirements": [],
+  "documentation": "https://github.com/bonq/radiboo-music-assistant#readme",
+  "multi_instance": true
+}
